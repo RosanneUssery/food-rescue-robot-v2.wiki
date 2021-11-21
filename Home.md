@@ -1,7 +1,7 @@
 ## Welcome to the food-rescue-robot-v2 wiki!
 
 ### What we started with:
-* Denver food Rescue Coordiinates grocery stores and farms that have food to donate with recipients (various orgs) to gather supplies and hand out immediately
+* Denver food Rescue Coordinates grocery stores and farms that have food to donate with recipients (various orgs) to gather supplies and hand out immediately
 * There are e-bikes, car shifts to be picked up to had out this food
 * This robot is set up to coordinate everyone 
 
@@ -17,7 +17,7 @@
 * Log in
 * Log out 
 * Waiver in a data 
-* #All info of all volunteers is 100% visible - HUGE SAFETY NO NO# 
+* **All info of all volunteers is 100% visible - HUGE SAFETY NO NO**
 
 ### Volunteer User MVP: 
      * One Time Shift
@@ -39,7 +39,7 @@
      * *Edit Log On/Edit Pick Up Report* 
           * Make a table of the drop down for maximum UX
           * Get rid of account description (never used/unneeded)
-          * How it was *weighed* needs to be only estimate and scale options
+          * How it was _weighed_ needs to be only estimate and scale options
           * Error Handle - need to have a value more than zero or a drop down in a pop up (or something like that) to explain value of zero
                 * if zero value is entered then render the options
           * Flag for admin - notes field can flag us
